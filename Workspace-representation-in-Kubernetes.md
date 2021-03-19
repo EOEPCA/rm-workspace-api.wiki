@@ -1,4 +1,4 @@
-# Bucket claim
+# K8s "Bucket" claim
 
 To state the need for the creation of a bucket e.g. with name "rm-user-john" the following Kubernetes CRD must be created in the cluster
 
@@ -17,4 +17,22 @@ spec:
   bucketName: rm-user-john
   secretName: bucket
   secretNamespace: rm-user-john
+```
+
+# K8s secret for user bucket 
+
+The following fieldnames are required in the secret to indicate a succeeded fulfillment process:
+
+```
+apiVersion: v1
+kind: Secret
+type: Opaque
+metadata:
+  name: bucket
+  namespace: rm-user-john
+data:
+  bucketname: <bucket name>
+  access: <access key> 
+  secret: <access secret>
+  projectid: <optional, needed for CreoDias/Openstack>
 ```
