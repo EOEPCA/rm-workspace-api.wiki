@@ -27,7 +27,7 @@ EOEPCA building blocks also strive to be applicable to different deployment scen
 
 - the provisioning of user storage (i.e. an S3 object storage bucket) is modelled as a long running (asynchronous) process:
 
-  1) state the need for the creation of this cloud resource via the workspace API - this is achieved in a generic way using a special Kubernetes Custom Resource Definition (CRD) representing such a claim (see Bucket Claim)
+  1) state the need for the creation of this cloud resource via the workspace API - this is achieved in a generic way using a special Kubernetes Custom Resource Definition (CRD) representing such a claim (see [Bucket claim](https://github.com/EOEPCA/rm-workspace-api/wiki/Workspace-representation-in-Kubernetes))
 
   2) wait for fulfillment of this need, i.e. the availability of user storage and access credentials exposed on the workspace API - this is achieved by watching for the creation of a Kubernetes Secret providing these details
 
@@ -39,7 +39,7 @@ note: it is also possible to not automate the fulfillment and just manually
 
   2) create object storage via platform tooling (i.e. use a  CLI, Terraform,... to create a bucket for a user)
 
-  3) create a Kubernetes Secret with access details which can be picked up by the workspace APU (see step 2 above)
+  3) create a [Kubernetes Secret](https://github.com/EOEPCA/rm-workspace-api/wiki/Workspace-representation-in-Kubernetes) with access details which can be picked up by the workspace APU (see step 2 above)
 
 # Fulfillment
 
