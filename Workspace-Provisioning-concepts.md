@@ -11,7 +11,7 @@ A workspace is represented in the following way:
   3) Quota (size in MB)
 - Component Endpoint Urls: Ingestor, Data Access, Catalogue
 
-Note: The individual bucket (i.e. workspace storage) can only be accessed via this access credentials by the user resp. by "cloud platform identities" explicitly whitelisted (e.g. the ADES component) based on bucket policies.
+Note: The workspace storage (i.e. the individual user bucket) can only be accessed via the access credentials or by "cloud platform identities" explicitly whitelisted (e.g. the ADES component) based on bucket policies.
 
 # Workspace vs User
 
