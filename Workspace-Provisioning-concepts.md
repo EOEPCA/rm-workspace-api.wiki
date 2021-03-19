@@ -2,7 +2,7 @@
 
 A User Workspace provides a service to users through which they can organize data/processing-services that are of current interest to them, they are currently working on, and to organize results of processing executed, Research Objects, etc.
 
-It is represented the following way:
+A workspace is represented in the following way:
 
 - Status: provisioning, ready, deprovisioning
 - Storage 
