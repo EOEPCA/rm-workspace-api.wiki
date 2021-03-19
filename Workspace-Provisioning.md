@@ -2,6 +2,8 @@ A User Workspace provides a service to users through which they can organize dat
 
 The individual EOEPCA building blocks enable different deployment scenarios supporting different conceptual models:
 
+![Workspace vs User](https://github.com/EOEPCA/rm-workspace-api/blob/master/images/workspace_vs_user.png)
+
 To support such flexibility neither the Resource Management nor the Processing & Chaining (with its ADES component) building block make assumptions on user ↔ workspace assignments and keep this out of their domain by offering an API to provision and manage workspaces.
 
 EOEPCA building blocks also strive to be applicable to different deployment scenarios and cloud provider capabilities by defining a common overall workflows and only abstracting the cloud platform specifics, i.e. the instantiation of the concretely available object storage solution in the case of the workflow provisioning:
