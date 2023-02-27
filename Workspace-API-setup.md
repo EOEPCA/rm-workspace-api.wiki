@@ -9,7 +9,7 @@ The following configuration must be provided for the workspace API:
 `GIT_REPO_RESOURCE_FOR_HELM_CHART_NAME`: Name of GitRepo source which contains the helm chart to be installed.  
 `GIT_REPO_RESOURCE_FOR_HELM_CHART_NAMESPACE`: Namespace of GitRepo source.  
 `HELM_CHART_NAME`: Name of helm chart to be installed.  
-`HELM_CHART_VERSION`: Version of helm chart to be installed.
+`HELM_CHART_VERSION`: Version of helm chart to be installed.  
 `BUCKET_ENDPOINT_URL`: The url of the bucket operator wrapper.
 
 ## Permissions
