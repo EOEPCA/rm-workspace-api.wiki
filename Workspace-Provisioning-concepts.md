@@ -31,7 +31,7 @@ EOEPCA building blocks also strive to be applicable to different deployment scen
 
   1) state the need for the creation of this cloud resource via the workspace API - this is achieved in a generic way using a special Kubernetes Custom Resource Definition (CRD) representing such a claim (see [Bucket claim](https://github.com/EOEPCA/rm-workspace-api/wiki/Workspace-representation-in-Kubernetes))
 
-  2) wait for fulfillment of this need, i.e. the availability of user storage and access credentials exposed on the workspace API - this is achieved by watching for the creation of a Kubernetes Secret providing these details
+  2)  implement the bucket creation by sending a post request to the `bucket operator wrapper` endpoint where bucket creation will either a. be accepted and is being processed in an asynchronous manner. In this case there will be waiting for fulfillment of this need, i.e. the availability of user storage and access credentials exposed on the workspace API - this is achieved by watching for the creation of a Kubernetes Secret providing these details.  or b. the bucket will be created accordingly and the bucket's access credentials will be sent in the response body. 
 
 - the concrete implementation of the fulfillment logic is fully pluggable - an example implementation demonstrating a fully automated solution for CreoDias/Openstack is provided as well (see [bucket-operator](https://github.com/EOEPCA/rm-bucket-operator))
 
