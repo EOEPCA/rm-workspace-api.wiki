@@ -2,7 +2,7 @@ During workspace creation the `workspace-api` needs to create an object storage 
 
 In order to allow this bucket creation step to be customised by the platform integrator, the workspace-api is configured with a webhook endpoint that is invoked to effect the bucket creation on behalf of the workspace-api.
 
-The workspace-api is configure by the following value in its helm chart deployment, e.g...
+The workspace-api is configured by the following value in its helm chart deployment, e.g...
 ```
 bucketEndpointUrl: "http://my-bucket-webhook:8080/bucket"
 ```
