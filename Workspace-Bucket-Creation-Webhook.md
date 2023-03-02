@@ -53,3 +53,8 @@ data:
 ```
 
 In this case the workspace-api will wait for the (asynchronous) creation of the specified secret before continuing with the workspace creation.
+
+**Overall Outcome**
+
+In both cases the ultimate outcome is the creation of the bucket in the back-end object storage, and the creation of a Kubernetes secret that maintains the credentials for access to the bucket. The existence of the bucket secret is prerequisite to the continuation of the user workspace creation.
+
