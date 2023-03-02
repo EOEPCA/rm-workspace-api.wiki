@@ -25,7 +25,7 @@ There are two possible approaches to implement this request, distinguished by th
   The bucket is created and the credentials are included in the response body.<br>
   In this case only the supplied `bucketName` is relevant to fulfil the request.
 * `201`<br>
-  The bucket will be created (asychronously) and the outcome is provided via a Kubernetes secret as per the `secretName` and `secretNamespace` request parameters
+  The bucket will be created (asychronously) and the outcome is provided by the webhook via a Kubernetes secret, as per the `secretName` and `secretNamespace` request parameters
 
 **`200` Response**
 
