@@ -1,3 +1,5 @@
+With helm chart version `1.3.1` of the `workspace-api` the approach to bucket creation has been re-architected to use a webhook approach.
+
 During workspace creation the `workspace-api` needs to create an object storage bucket for the user. The method by which the bucket is created is a function of the hosting infrastructure object storage layer - i.e. there is no 'common' approach for the `workspace-api` to perform the bucket creation.
 
 In order to allow this bucket creation step to be customised by the platform integrator, the workspace-api is configured with a webhook endpoint that is invoked to effect the bucket creation on behalf of the workspace-api.
