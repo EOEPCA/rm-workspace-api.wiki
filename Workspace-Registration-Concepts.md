@@ -25,9 +25,10 @@ Register endpoint is used to register data by reference to a url. The endpoint a
 `type` can be one of
   1) `stac-item` pointing to a static STAC Catalogue to be harvested and the included STAC Items to be registered both to Resource Catalogue and Data Access components.
   2) `ades` pointing to an ADES instance to register in the Resource Catalogue
-  3) `oaproc` pointing to an OGC API - Processes endpoint to register in the Resource Catalogue
-  4) `catalogue` pointing to an OGC API - Records, OGC CSW, OpenSearch or STAC API endpoint to register in the Resource Catalogue
-  5) `xml` pointing to an ISO 19115 records to register in the Resource Catalogue
+  3) `application` pointing to an application package to register in the Resource Catalogue
+  4) `oaproc` pointing to an OGC API - Processes endpoint to register in the Resource Catalogue
+  5) `catalogue` pointing to an OGC API - Records, OGC CSW, OpenSearch or STAC API endpoint to register in the Resource Catalogue
+  6) `xml` pointing to an ISO 19115 records to register in the Resource Catalogue
 
 The `url` parameter is the URL of the dataset or service to be registered
 The `parent_identifier` is the identifier of the collection that the dataset or service belongs to.
